@@ -120,6 +120,7 @@ const UPPERCASES = {
 	'ijsselmeer': 'IJsselmeer',
 	'leeuwarden': 'Leeuwarden',
 	'lille': 'Lille',
+	'nauw van calais': 'Nauw van Calais',
 	'nederland': 'Nederland',
 	'noorse': 'Noorse',
 	'noordzee': 'Noordzee',
